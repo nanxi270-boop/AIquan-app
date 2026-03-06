@@ -1,0 +1,16 @@
+{
+  "name": "ai-trading-interface",
+  "version": "1.0.0",
+  "description": "AI\u667a\u80fd\u589e\u5f3a\u7248\u4ea4\u6613\u754c\u9762",
+  "scripts": {
+    "dev": "python -m http.server 8080",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "trading",
+    "ai",
+    "interface"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,229 @@
+2026-03-06 09:48:40 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028BE9460> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:48:40 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:48:40 | INFO | New task created | {'src': 'taskmgr', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:48:40 | INFO | Added single message: +3218 tokens, total: 3218, id: aM9WxdAnUSo | {'src': 'context_manager', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:48:43 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:48:43 | INFO | Context compressed: 1->1 messages, 3218->3218 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:48:51 | INFO | Updated context tokens from LLM usage: 4016 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:48:51 | INFO | Added 2 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:48:51 | INFO | Exec: <CodeBlock name=check_files, version=1, lang=python, path=blocks/check_files.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:48:51 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:48:51 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'check_files'}
+2026-03-06 09:49:59 | INFO | Updated context tokens from LLM usage: 7614 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:49:59 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:49:59 | INFO | Exec: <CodeBlock name=create_project, version=1, lang=python, path=blocks/create_project.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:49:59 | ERROR | Error in code block create_project: name 'current_dir' is not defined | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'PythonExecutor'}
+2026-03-06 09:51:11 | INFO | Updated context tokens from LLM usage: 14850 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:51:11 | INFO | Update block create_project version to 2 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:51:11 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:51:11 | INFO | Exec: <CodeBlock name=create_project, version=2, lang=python, path=blocks/create_project.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:51:11 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'create_project'}
+2026-03-06 09:51:50 | INFO | Updated context tokens from LLM usage: 19391 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:51:50 | INFO | Update block todo version to 2 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:51:50 | INFO | Added 2 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:51:50 | INFO | Exec: <CodeBlock name=init_git, version=1, lang=python, path=blocks/init_git.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:51:50 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'init_git'}
+2026-03-06 09:52:11 | INFO | Updated context tokens from LLM usage: 20748 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:52:11 | INFO | Update block todo version to 3 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:52:11 | INFO | Added 2 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:52:11 | INFO | Exec: <CodeBlock name=check_git_config, version=1, lang=python, path=blocks/check_git_config.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:52:11 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'check_git_config'}
+2026-03-06 09:52:23 | INFO | Updated context tokens from LLM usage: 21553 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:52:23 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:52:23 | INFO | Exec: <CodeBlock name=check_gh_cli, version=1, lang=python, path=blocks/check_gh_cli.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:52:23 | ERROR | Error in code block check_gh_cli: [WinError 2] 系统找不到指定的文件。 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'PythonExecutor'}
+2026-03-06 09:52:36 | INFO | Updated context tokens from LLM usage: 23168 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:52:36 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:52:36 | INFO | Exec: <CodeBlock name=create_github_repo, version=1, lang=python, path=blocks/create_github_repo.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:52:36 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'create_github_repo'}
+2026-03-06 09:52:37 | WARNING | Task not saved, trying to save | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:52:37 | INFO | Saved task state to file | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 09:52:37 | INFO | Task auto saved | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:52:37 | INFO | Task done | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': WindowsPath('C:/Users/AYCS/aipywork/CYmciFR8kKizXRwxpvPuq')}
+2026-03-06 09:53:11 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028D18F50> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:11 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:53:11 | INFO | New task created | {'src': 'taskmgr', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:11 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028D2DCA0> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:11 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028D2DCA0> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:11 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:53:11 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:53:11 | INFO | Step has 7 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Step has 7 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 0: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 0: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 2: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 2: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 3: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 3: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 4: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 4: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 5: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 5: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 6: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Preserving Round 6: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Execution records preserved: 7 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Execution records preserved: 7 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:53:11 | INFO | Step compact result: (0, 17, 0, 111340) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:53:11 | INFO | Step compact result: (0, 17, 0, 111340) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:53:11 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:53:11 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:53:11 | INFO | Sliding window compression: 17 -> 7 messages, 6173 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'SlidingWindowStrategy'}
+2026-03-06 09:53:11 | INFO | Sliding window compression: 17 -> 7 messages, 6173 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'SlidingWindowStrategy'}
+2026-03-06 09:53:11 | INFO | Context compressed: 17->7 messages, 111340->6173 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:53:11 | INFO | Context compressed: 17->7 messages, 111340->6173 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:53:41 | INFO | Updated context tokens from LLM usage: 6666 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:53:41 | INFO | Updated context tokens from LLM usage: 6666 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:53:41 | ERROR | Block not found | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks', 'block_name': 'create_repo_manual'}
+2026-03-06 09:53:41 | ERROR | Block not found | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks', 'block_name': 'create_repo_manual'}
+2026-03-06 09:53:47 | WARNING | Task not saved, trying to save | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:47 | WARNING | Task not saved, trying to save | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:47 | INFO | Saved task state to file | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 09:53:47 | INFO | Saved task state to file | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 09:53:47 | INFO | Task auto saved | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:47 | INFO | Task auto saved | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:53:47 | INFO | Task done | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': WindowsPath('C:/Users/AYCS/aipywork/CYmciFR8kKizXRwxpvPuq')}
+2026-03-06 09:53:47 | INFO | Task done | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': WindowsPath('C:/Users/AYCS/aipywork/CYmciFR8kKizXRwxpvPuq')}
+2026-03-06 09:55:56 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028CC5370> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:55:56 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:55:56 | INFO | New task created | {'src': 'taskmgr', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:55:56 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028CDDDC0> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:55:56 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028CDDDC0> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 09:55:56 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:55:56 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 09:55:56 | INFO | Step has 2 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Step has 2 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Preserving Round 0: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Preserving Round 0: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Execution records preserved: 2 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Execution records preserved: 2 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 09:55:56 | INFO | Step compact result: (0, 22, 0, 118006) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:55:56 | INFO | Step compact result: (0, 22, 0, 118006) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:55:56 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:55:56 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:55:56 | INFO | Sliding window compression: 22 -> 7 messages, 4866 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'SlidingWindowStrategy'}
+2026-03-06 09:55:56 | INFO | Sliding window compression: 22 -> 7 messages, 4866 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'SlidingWindowStrategy'}
+2026-03-06 09:55:56 | INFO | Context compressed: 22->7 messages, 118006->4866 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:55:56 | INFO | Context compressed: 22->7 messages, 118006->4866 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:56:23 | INFO | Updated context tokens from LLM usage: 6863 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:56:23 | INFO | Updated context tokens from LLM usage: 6863 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:56:23 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:56:23 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 09:56:23 | INFO | Exec: <CodeBlock name=cleanup_project, version=1, lang=python, path=blocks/cleanup_project.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:56:23 | INFO | Exec: <CodeBlock name=cleanup_project, version=1, lang=python, path=blocks/cleanup_project.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:56:23 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:56:23 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 09:56:23 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'cleanup_project'}
+2026-03-06 09:56:23 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'cleanup_project'}
+2026-03-06 09:56:39 | INFO | Updated context tokens from LLM usage: 8374 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:56:39 | INFO | Updated context tokens from LLM usage: 8374 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 09:56:39 | INFO | Saved task state to file | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 09:56:39 | INFO | Saved task state to file | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 09:56:39 | INFO | Task auto saved | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:56:39 | INFO | Task auto saved | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 09:56:39 | INFO | Step done | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'rounds': 2}
+2026-03-06 09:56:39 | INFO | Step done | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'rounds': 2}
+2026-03-06 10:01:50 | INFO | Step has 2 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Step has 2 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Preserving Round 0: SUCCESS: 1/1 tools | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Preserving Round 0: SUCCESS: 1/1 tools | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Execution records preserved: 2 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Execution records preserved: 2 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:01:50 | INFO | Step compact result: (0, 11, 0, 8374) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:01:50 | INFO | Step compact result: (0, 11, 0, 8374) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:01:50 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:01:50 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:01:50 | INFO | Context compressed: 11->11 messages, 8374->8374 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:01:50 | INFO | Context compressed: 11->11 messages, 8374->8374 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:02:23 | INFO | Updated context tokens from LLM usage: 9585 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:02:23 | INFO | Updated context tokens from LLM usage: 9585 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:02:23 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:02:23 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:02:23 | WARNING | Duplicate tool call ID detected: 1 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'ToolCallProcessor'}
+2026-03-06 10:02:23 | WARNING | Duplicate tool call ID detected: 1 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'ToolCallProcessor'}
+2026-03-06 10:02:49 | INFO | Updated context tokens from LLM usage: 10570 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:02:49 | INFO | Updated context tokens from LLM usage: 10570 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:02:49 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:02:49 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:02:49 | INFO | Exec: <CodeBlock name=push_github_code, version=1, lang=python, path=blocks/push_github_code.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:02:49 | INFO | Exec: <CodeBlock name=push_github_code, version=1, lang=python, path=blocks/push_github_code.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:02:52 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'push_github_code'}
+2026-03-06 10:02:52 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'push_github_code'}
+2026-03-06 10:03:24 | INFO | Updated context tokens from LLM usage: 13293 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:03:24 | INFO | Updated context tokens from LLM usage: 13293 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:03:24 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:03:24 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:03:24 | INFO | Exec: <CodeBlock name=fix_git_auth, version=1, lang=python, path=blocks/fix_git_auth.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:03:24 | INFO | Exec: <CodeBlock name=fix_git_auth, version=1, lang=python, path=blocks/fix_git_auth.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:53:56 | WARNING | Task not saved, trying to save | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:53:56 | WARNING | Task not saved, trying to save | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:53:56 | INFO | Saved task state to file | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 10:53:56 | INFO | Saved task state to file | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 10:53:56 | INFO | Task auto saved | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:53:56 | INFO | Task auto saved | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:53:56 | INFO | Task done | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': WindowsPath('C:/Users/AYCS/aipywork/CYmciFR8kKizXRwxpvPuq')}
+2026-03-06 10:53:56 | INFO | Task done | {'src': 'task', 'task_id': 'CYmciFR8kKizXRwxpvPuq', 'path': WindowsPath('C:/Users/AYCS/aipywork/CYmciFR8kKizXRwxpvPuq')}
+2026-03-06 10:54:20 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028CA9280> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:54:20 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 10:54:20 | INFO | New task created | {'src': 'taskmgr', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:54:20 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028CBE870> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:54:20 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000000028CBE870> | {'src': 'block_executor', 'task_id': 'CYmciFR8kKizXRwxpvPuq'}
+2026-03-06 10:54:20 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 10:54:20 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'TypedEventBus'}
+2026-03-06 10:54:20 | INFO | Step has 3 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Step has 3 rounds, implementing smart compact | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Preserving Round 0: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Preserving Round 0: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Preserving Round 1: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Preserving Round 2: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Preserving Round 2: TEXT_ONLY | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Will clean 0 messages from deletable rounds | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | No messages need to be cleaned | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Execution records preserved: 3 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Execution records preserved: 3 rounds kept | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'StepCleaner'}
+2026-03-06 10:54:20 | INFO | Step compact result: (0, 34, 0, 166691) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:54:20 | INFO | Step compact result: (0, 34, 0, 166691) | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:54:20 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:54:20 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:54:20 | INFO | Sliding window compression: 34 -> 7 messages, 6742 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'SlidingWindowStrategy'}
+2026-03-06 10:54:20 | INFO | Sliding window compression: 34 -> 7 messages, 6742 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'SlidingWindowStrategy'}
+2026-03-06 10:54:20 | INFO | Context compressed: 34->7 messages, 166691->6742 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:54:20 | INFO | Context compressed: 34->7 messages, 166691->6742 tokens | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:54:43 | INFO | Updated context tokens from LLM usage: 9257 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:54:43 | INFO | Updated context tokens from LLM usage: 9257 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:54:43 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:54:43 | INFO | Added 1 blocks | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'CodeBlocks'}
+2026-03-06 10:54:43 | INFO | Exec: <CodeBlock name=list_project_files, version=1, lang=python, path=blocks/list_project_files.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:54:43 | INFO | Exec: <CodeBlock name=list_project_files, version=1, lang=python, path=blocks/list_project_files.py> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:54:43 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:54:43 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'block_executor'}
+2026-03-06 10:54:43 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'list_project_files'}
+2026-03-06 10:54:43 | INFO | Add module | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'BlockImporter', 'name': 'list_project_files'}
+2026-03-06 10:54:51 | INFO | Updated context tokens from LLM usage: 10711 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:54:51 | INFO | Updated context tokens from LLM usage: 10711 | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'context_manager'}
+2026-03-06 10:54:51 | INFO | Saved task state to file | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 10:54:51 | INFO | Saved task state to file | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'path': 'C:\\Users\\AYCS\\aipywork\\CYmciFR8kKizXRwxpvPuq\\task.json'}
+2026-03-06 10:54:51 | INFO | Task auto saved | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:54:51 | INFO | Task auto saved | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task'}
+2026-03-06 10:54:51 | INFO | Step done | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'rounds': 2}
+2026-03-06 10:54:51 | INFO | Step done | {'task_id': 'CYmciFR8kKizXRwxpvPuq', 'src': 'task', 'rounds': 2}

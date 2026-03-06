@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能增强版交易界面</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 AI智能增强版交易界面</h1>
+            <div class="status-bar">
+                <span class="status online">● 系统在线</span>
+                <span id="currentTime"></span>
+            </div>
+        </header>
+        
+        <main>
+            <div class="dashboard">
+                <!-- AI分析面板 -->
+                <section class="ai-panel">
+                    <h2>🧠 AI智能分析</h2>
+                    <div class="ai-content">
+                        <div class="ai-suggestion">
+                            <h3>市场趋势预测</h3>
+                            <p>基于深度学习模型分析，当前市场呈现上涨趋势，建议关注科技板块。</p>
+                            <div class="confidence">置信度: 87%</div>
+                        </div>
+                        <div class="ai-alert">
+                            <h3>⚠️ 风险提示</h3>
+                            <p>检测到异常交易量，请注意市场波动风险。</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 交易面板 -->
+                <section class="trade-panel">
+                    <h2>💹 快速交易</h2>
+                    <div class="trade-form">
+                        <div class="form-group">
+                            <label>交易对</label>
+                            <select id="tradingPair">
+                                <option>BTC/USDT</option>
+                                <option>ETH/USDT</option>
+                                <option>SOL/USDT</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>交易类型</label>
+                            <div class="trade-type">
+                                <button class="btn-buy active" onclick="setTradeType('buy')">买入</button>
+                                <button class="btn-sell" onclick="setTradeType('sell')">卖出</button>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>数量</label>
+                            <input type="number" id="amount" placeholder="输入数量" value="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label>价格 (USDT)</label>
+                            <input type="number" id="price" placeholder="当前价格" value="67500">
+                        </div>
+                        <button class="btn-submit" onclick="executeTrade()">执行交易</button>
+                    </div>
+                </section>
+                
+                <!-- 持仓信息 -->
+                <section class="portfolio-panel">
+                    <h2>💼 我的持仓</h2>
+                    <div class="portfolio-list">
+                        <div class="portfolio-item">
+                            <div class="coin-info">
+                                <span class="coin-name">BTC</span>
+                                <span class="coin-amount">0.5234</span>
+                            </div>
+                            <div class="coin-value">
+                                <span class="value">$35,329.50</span>
+                                <span class="change positive">+2.34%</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item">
+                            <div class="coin-info">
+                                <span class="coin-name">ETH</span>
+                                <span class="coin-amount">3.2567</span>
+                            </div>
+                            <div class="coin-value">
+                                <span class="value">$9,770.10</span>
+                                <span class="change negative">-1.23%</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
